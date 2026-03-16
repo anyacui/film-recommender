@@ -1,0 +1,37 @@
+# Data
+data/
+*.dat
+*.csv
+ 
+# Saved models
+*.pt
+*.pth
+notebooks/*.pt
+notebooks/*.pth
+ 
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+ 
+# Virtual environment
+venv/
+.venv/
+env/
+ 
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+ 
+# VS Code
+.vscode/
+ 
+# macOS
+.DS_Store
+ 
+# Logs and temp files
+*.log
+*.tmp

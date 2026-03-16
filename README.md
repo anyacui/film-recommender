@@ -65,8 +65,7 @@ Film ID  →  Embedding(3706, 128)  ─┘               → Linear(64→32)  �
 
 [MovieLens 1M](https://grouplens.org/datasets/movielens/1m/) — 1,000,209
 ratings from 6,040 users across 3,706 films. The user-item interaction matrix
-is 95.5% sparse, meaning the model learns to predict ratings across an
-overwhelmingly unobserved space from the 4.5% of interactions it has seen.
+is 95.5% sparse sothe model learns to predict ratings across a largely unobserved space from the 4.5% of interactions it has seen.
 
 | Split | Ratings |
 |-------|---------|
